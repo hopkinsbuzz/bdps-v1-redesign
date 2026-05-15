@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<title>Bearded Dragon Profit System — v1</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',-apple-system,sans-serif;background:#0D1423;color:#e2e8f0;line-height:1.8;-webkit-font-smoothing:antialiased}
+.container{max-width:720px;margin:0 auto;padding:0 24px}
+
+/* HERO */
+.hero{min-height:90vh;display:flex;flex-direction:column;justify-content:center;padding:80px 0}
+.pi{font-size:3.2rem;font-weight:900;line-height:1.05;color:#fff;margin-bottom:20px;letter-spacing:-1px}
+.pi span{color:#f5a623}
+.mr{font-size:1.35rem;font-weight:400;color:#94a3b8;line-height:1.5;margin-bottom:14px}
+.os{font-size:1.05rem;color:#64748b;margin-bottom:32px;line-height:1.6}
+.proof{border-left:3px solid #f5a623;padding:12px 20px;background:rgba(245,166,35,0.06);border-radius:0 6px 6px 0;margin-bottom:40px;font-size:0.95rem;color:#94a3b8;font-style:italic}
+.cta-block{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.cta-btn{display:inline-flex;align-items:center;gap:8px;background:#f5a623;color:#0D1423;padding:16px 40px;font-size:1.05rem;font-weight:700;border-radius:8px;text-decoration:none;transition:all 0.2s}
+.cta-btn:hover{background:#e09515;transform:translateY(-1px)}
+.reassure{font-size:0.8rem;color:#475569}
+.reassure span{padding:0 8px;color:#334155}
+.reassure span+span{border-left:1px solid #333}
+.scroll-indicator{text-align:center;margin-top:60px;color:#334155;font-size:0.8rem;letter-spacing:2px;text-transform:uppercase}
+
+/* SECTIONS */
+section{padding:60px 0;border-bottom:1px solid rgba(255,255,255,0.04)}
+section:last-child{border-bottom:none}
+.content{max-width:680px;margin:0 auto}
+h2{font-size:1.6rem;font-weight:800;color:#fff;margin-bottom:8px;letter-spacing:-0.3px}
+h2 .sub{display:block;font-size:0.8rem;font-weight:600;color:#f5a623;text-transform:uppercase;letter-spacing:2px;margin-bottom:6px}
+h3{font-size:1.1rem;font-weight:700;color:#fff;margin:28px 0 8px}
+p{font-size:1rem;color:#94a3b8;margin-bottom:16px;line-height:1.8}
+p strong{color:#e2e8f0;font-weight:600}
+ul{list-style:none;margin:20px 0;padding:0}
+ul li{padding:10px 0 10px 28px;position:relative;color:#94a3b8;font-size:0.95rem;line-height:1.6;border-bottom:1px solid rgba(255,255,255,0.03)}
+ul li:last-child{border-bottom:none}
+ul li::before{content:'→';position:absolute;left:0;color:#f5a623;font-weight:700}
+.card{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:12px;padding:28px;margin:28px 0}
+.card p:last-child{margin-bottom:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:28px 0}
+.grid-item{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:10px;padding:20px}
+.grid-item strong{display:block;font-size:1.25rem;color:#fff;margin-bottom:4px}
+.grid-item span{font-size:0.85rem;color:#64748b}
+blockquote{border-left:3px solid #f5a623;padding:16px 20px;margin:24px 0;background:rgba(245,166,35,0.04);border-radius:0 8px 8px 0;color:#94a3b8;font-style:italic}
+
+/* OBJECTIONS */
+.obj-item{padding:16px 0;border-bottom:1px solid rgba(255,255,255,0.04)}
+.obj-item:last-child{border-bottom:none}
+.obj-q{font-weight:700;color:#fff;margin-bottom:4px;font-size:0.95rem}
+.obj-a{color:#64748b;font-size:0.9rem;line-height:1.6}
+
+/* CTA FINAL */
+.cta-section{text-align:center;padding:80px 0}
+.price-tag{font-size:3rem;font-weight:900;color:#fff;margin-bottom:4px}
+.price-note{font-size:0.85rem;color:#475569;margin-bottom:32px}
+.gbox{background:rgba(245,166,35,0.06);border:1px solid rgba(245,166,35,0.15);border-radius:12px;padding:32px 24px;text-align:center;margin:40px 0}
+.gbox h3{color:#f5a623;margin-top:0}
+.gbox p{color:#94a3b8}
+.badge{display:inline-block;background:rgba(245,166,35,0.1);color:#f5a623;padding:4px 14px;border-radius:20px;font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:32px}
+.footer{text-align:center;padding:32px 0;font-size:0.75rem;color:#334155}
+hr{display:none}
+
+@media(max-width:640px){
+  .pi{font-size:2.2rem}
+  .mr{font-size:1.1rem}
+  .hero{padding:60px 0}
+  section{padding:40px 0}
+  .grid{grid-template-columns:1fr}
+  .card{padding:20px}
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<!-- ===== HERO ===== -->
+<div class="hero">
+<div class="pi">You're Leaving <span>$100 Bills</span> on the Couch.</div>
+<div class="mr">A 4-part system turns one pair of bearded dragons into a cash-flowing business you run from your living room.</div>
+<div class="os">You stop being a hobbyist and start being the person who supplies a market that can't get enough.</div>
+<div class="proof">"Sold out before I finished posting. 4 babies, $340, in under 2 hours." — J.T., early adopter</div>
+<div class="cta-block">
+<a href="#" class="cta-btn">Get The Bearded Dragon Profit System →</a>
+<div class="reassure"><span>Instant access</span><span>7-day guarantee</span><span>$27</span></div>
+</div>
+<div class="scroll-indicator">↓ Scroll to see the system</div>
+</div>
+
+<!-- ===== 1. EXTERNAL PROOF ===== -->
+<section>
+<div class="content">
+<h2><span class="sub">Proof Layer</span>Real Numbers. Real Results.</h2>
+<p>A single breeding pair produces <strong>15–30 hatchlings per clutch</strong>. Each hatchling sells for <strong>$50–$150</strong> depending on morph and color. One successful clutch grosses <strong>$750–$4,500</strong>.</p>
+<p>First clutch sold out in <strong>3 days</strong>. Second clutch had a waiting list before the eggs hatched. Pet store owners requested <strong>weekly supply</strong>.</p>
+<div class="grid">
+<div class="grid-item"><strong>$8,000+</strong><span>Annual revenue per pair</span></div>
+<div class="grid-item"><strong>$2/day</strong><span>Cost to maintain per pair</span></div>
+<div class="grid-item"><strong>3 days</strong><span>First clutch sellout time</span></div>
+<div class="grid-item"><strong>2–3x</strong><span>Clutches per year per pair</span></div>
+</div>
+<p><strong>Reference:</strong> Screenshots of sold-out listings, buyer waitlist DMs, and wholesale invoices are included in the system.</p>
+</div>
+</section>
+
+<!-- ===== 2. OUTCOMES ===== -->
+<section>
+<div class="content">
+<h2><span class="sub">Outcome Anchoring</span>What You Will Have in 90 Days</h2>
+<ul>
+<li>Hatch your first clutch within 90 days of setup</li>
+<li>Generate $750–$4,500 from a single breeding cycle</li>
+<li>Build a buyer list that pays you before eggs hatch</li>
+<li>Scale from 1 pair to 5 pairs without doubling your hours</li>
+<li>Validate your market with one Facebook Marketplace post</li>
+</ul>
+</div>
+</section>
+
+<!-- ===== 3. OBJECTIONS ===== -->
+<section>
+<div class="content">
+<h2><span class="sub">Objection Domination</span>10 Reasons to Say No — Answered</h2>
+
+<div class="obj-item">
+<div class="obj-q">"I don't have time."</div>
+<div class="obj-a">20 minutes of daily care. Less than a single episode of anything. If you have 20 minutes, you have time for this business.</div>
+</div>
+<div class="obj-item">
+<div class="obj-q">"I've bought guides before. They were garbage."</div>
+<div class="obj-a">This isn't a 10-page PDF. It's a battle-tested 4-part operational system built by someone who has bred, sold, and scaled. Every step is specific and actionable.</div>
+</div>
+<div class="obj-item">
+<div class="obj-q">"I never finish what I start."</div>
+<div class="obj-a">Setup takes one weekend. After that, the routine carries you. Dragons literally remind you to feed them — the system has momentum built in.</div>
+</div>
+<div class="obj-item">
+<div class="obj-q">"I'm not technical."</div>
+<div class="obj-a">There's nothing technical about this. You set up an enclosure. You feed animals. You post listings. No code. No software. No tech stack. No learning curve.</div>
+</div>
+<div class="obj-item">
+<div class="obj-q">"Breeding sounds complicated."</div>
+<div class="obj-a">Less complicated than owning a dog. The natural cycle does most of the work. You just need to know timing and signs — exactly what the system walks you through.</div>
+</div>
+<div class="obj-item">
+<div class="obj-q">"I don't have space."</div>
+<div class="obj-a">One pair needs a 4x2x2 foot enclosure. That's the footprint of a small bookshelf. If you have 8 square feet of floor space, you have room to run this business.</div>
+</div>
+<div class="obj-item">
+<div class="obj-q">"Startup cost is too high."</div>
+<div class="obj-a">Under $500 for your first pair and full setup. A single clutch at minimum pricing ($50/baby x 15) pays $750. You are profitable after your first sale.</div>
+</div>
+<div class="obj-item">
+<div class="obj-q">"What if I can't sell them?"</div>
+<div class="obj-a">Demand exceeds supply nationwide. Pet stores buy wholesale. Private buyers line up. The only people who can't sell are the ones who price wrong or don't know where to list — the system covers both.</div>
+</div>
+<div class="obj-item">
+<div class="obj-q">"I don't have an audience."</div>
+<div class="obj-a">You don't need one. Craigslist, Facebook Marketplace, and pet store consignment don't require followers. This is a local cash business, not an influencer play.</div>
+</div>
+<div class="obj-item">
+<div class="obj-q">"What if I'm not creative?"</div>
+<div class="obj-a">Good. Breeding rewards consistency, not creativity. Follow the protocol. Stick to the schedule. The animals do the rest. Creativity is optional. Discipline isn't.</div>
+</div>
+</div>
+</section>
+
+<!-- ===== 4. IDENTITY ===== -->
+<section>
+<div class="content">
+<h2><span class="sub">Identity Transformation</span>Who You Become</h2>
+<p>You don't just learn how to breed dragons. You become a different kind of person.</p>
+<ul>
+<li><strong>Operator.</strong> You move. You don't plan to move.</li>
+<li><strong>Builder at speed.</strong> Setup in one weekend. Hatch in 90 days. Cash in hand.</li>
+<li><strong>Asset launcher.</strong> One pair becomes a recurring revenue stream you own.</li>
+<li><strong>Early mover.</strong> You found a market most people overlook and took it before they did.</li>
+<li><strong>Quietly dangerous.</strong> You smile when people ask what you do. They never see it coming.</li>
+</ul>
+</div>
+</section>
+
+<!-- ===== 5. FUTURE VISUALIZATION ===== -->
+<section>
+<div class="content">
+<h2><span class="sub">Future Visualization</span>Two Scenes. One Outcome.</h2>
+
+<blockquote><strong>Scene 1.</strong> Breakfast. Phone buzzes. Facebook notification: "Is the orange one still available?" You reply yes. Venmo notification: $75. You finish your coffee. That transaction took 10 seconds for an animal that cost you pocket change to raise.</blockquote>
+
+<blockquote><strong>Scene 2.</strong> Saturday morning. Your female is basking, fat and healthy. You check the incubator — three eggs pipping. Babies hatching. You post later that day: "Bearded dragon babies, healthy and eating, $75 each." By Sunday evening you've sold 3. $225. You watched a movie that night.</blockquote>
+</div>
+</section>
+
+<!-- ===== 6. DIFFERENTIATION ===== -->
+<section>
+<div class="content">
+<h2><span class="sub">Differentiation</span>This Is Not What You Think</h2>
+<p>This is <strong>not</strong> a ChatGPT prompt pack. Not a launch course. Not a guru selling passive income scripts with no real product behind them.</p>
+<p>This is a <strong>physical inventory business</strong>. You handle live animals. You produce real inventory. You sell to real people who hand you real money.</p>
+<p>It's not a theory. It's not a template. It's a process that produces living, breathing inventory people compete to buy.</p>
+</div>
+</section>
+
+<!-- ===== 7. URGENCY ===== -->
+<section>
+<div class="content">
+<h2><span class="sub">Urgency</span>Founder Pricing — Not Permanent</h2>
+<p>This system is $27 right now because it's early. As adoption grows, the price moves to $47, then $67, then $97. You are locking in the lowest possible tier.</p>
+<p>That's not a sales trick. It's a decision: buy now at the bottom or pay more later.</p>
+</div>
+</section>
+
+<!-- ===== 8. 37-MINUTE BREAKDOWN ===== -->
+<section>
+<div class="content">
+<h2><span class="sub">The Build</span>From Zero to Operational in 37 Minutes</h2>
+<div class="card">
+<p><strong>Minute 0–5 →</strong> Read the Setup section. Make your equipment list.</p>
+<p><strong>Minute 5–15 →</strong> Order enclosure and gear online. 10 minutes of clicking.</p>
+<p><strong>Minute 15–25 →</strong> Source your first pair of dragons using the supplier guide.</p>
+<p><strong>Minute 25–30 →</strong> Set up the enclosure per exact specifications.</p>
+<p><strong>Minute 30–37 →</strong> Begin daily care routine. You are operational.</p>
+</div>
+</div>
+</section>
+
+<!-- ===== 9. CTA STACK ===== -->
+<section style="border-bottom:none">
+<div class="content">
+<h2><span class="sub">What You Get</span>The Complete System</h2>
+<ul>
+<li>Instant download of the full 4-part system</li>
+<li>Step-by-step setup instructions with equipment links</li>
+<li>Breeding calendar with exact timing for every stage</li>
+<li>Listing templates — copy, paste, and post</li>
+<li>Pricing guide by morph, color, and size</li>
+<li>Health protocol that prevents 90% of common issues</li>
+<li>Scaling framework — 1 pair to 10 pairs</li>
+</ul>
+
+<div class="gbox">
+<h3>7-Day Guarantee</h3>
+<p>Read the system. Follow the setup. If you do not feel confident breeding bearded dragons for profit within 7 days, email me for a full refund. No conditions. No questions. No hassle.</p>
+</div>
+
+<div class="cta-section">
+<div class="price-tag">$27</div>
+<div class="price-note">Founder pricing — increases after this batch</div>
+<a href="#" class="cta-btn">Buy The Bearded Dragon Profit System →</a>
+<div class="reassure" style="margin-top:12px"><span>Instant digital access</span><span>7-day guarantee</span><span>Start this weekend</span></div>
+</div>
+</div>
+</section>
+
+<div class="footer">Bearded Dragon Profit System — Builder's Edition. <br style="display:block">Operate, don't observe. Built with OpenClaw.</div>
+
+</div>
+</body>
+</html>
